@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440"><defs>
+ <radialGradient id="card" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#12465e"/><stop offset="1" stop-color="#07151f"/></radialGradient>
+ <radialGradient id="sky" cx="50%" cy="35%" r="80%"><stop offset="0" stop-color="#0f3d55"/><stop offset="1" stop-color="#071a27"/></radialGradient>
+</defs>
+<style>
+ .float{animation:fl 3.6s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+ .blink{animation:bl 4.5s infinite;transform-origin:0 0}@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+ .tw{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+ .pulse{animation:pu 3s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.1}50%{opacity:.3}}
+ .z1,.z2{animation:zz 3s ease-in-out infinite}.z2{animation-delay:1.2s}@keyframes zz{0%{opacity:0;transform:translateY(8px)}50%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+ .shadow{animation:sh 3.6s ease-in-out infinite;transform-origin:440px 330px}@keyframes sh{0%,100%{transform:scale(1)}50%{transform:scale(.85)}}
+</style>
+<rect width="880" height="440" rx="28" fill="#0a0e12"/>
+<rect x="22" y="22" width="836" height="396" rx="22" fill="url(#sky)"/>
+<text x="46" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#86f0c4">CODE PET · @MM-BLACK65</text>
+<rect x="644" y="40" width="190" height="32" rx="16" fill="#1f4068"/>
+<text x="739" y="61" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#9cc8ff">AWAKE · FED TODAY</text>
+<circle cx="150" cy="120" r="2.5" fill="#86f0c4" class="tw" style="animation-delay:0s"/><circle cx="260" cy="95" r="1.5" fill="#ffe6a0" class="tw" style="animation-delay:0.6s"/><circle cx="700" cy="140" r="2.5" fill="#7fa6c8" class="tw" style="animation-delay:1.2s"/><circle cx="790" cy="120" r="1.5" fill="#86f0c4" class="tw" style="animation-delay:1.7999999999999998s"/><circle cx="160" cy="240" r="2.5" fill="#ffe6a0" class="tw" style="animation-delay:2.4s"/><circle cx="620" cy="205" r="1.5" fill="#7fa6c8" class="tw" style="animation-delay:3s"/>
+<ellipse class="shadow" cx="440" cy="318" rx="62" ry="9" fill="#02080d" opacity=".6"/>
+<g transform="translate(440,245) scale(1)"><g class="float">
+ <ellipse cx="-26" cy="62" rx="16" ry="9" fill="#c8561c"/><ellipse cx="26" cy="62" rx="16" ry="9" fill="#c8561c"/>
+ <ellipse cx="0" cy="0" rx="62" ry="58" fill="#c8561c"/><ellipse cx="-2" cy="-4" rx="60" ry="55" fill="#f59a4a"/>
+ <ellipse cx="-20" cy="-34" rx="22" ry="10" fill="#fff" opacity=".28" transform="rotate(-20 -20 -34)"/>
+ <ellipse cx="0" cy="18" rx="34" ry="24" fill="#fff" opacity=".18"/>
+ <ellipse cx="-34" cy="8" rx="9" ry="6" fill="#ff7a8a" opacity=".6"/><ellipse cx="34" cy="8" rx="9" ry="6" fill="#ff7a8a" opacity=".6"/>
+ <circle cx="-42" cy="12" r="6" fill="#3b6fc4"/><circle cx="38" cy="-30" r="5" fill="#e8563c"/><circle cx="46" cy="22" r="5" fill="#f26b8a"/><path d="M-26 -52 l8 -16 l9 12 l9 -16 l9 16 l9 -12 l8 16 q-26 8 -52 0z" fill="#f4efe2"/><g class="blink"><ellipse cx="-20" cy="-4" rx="5.5" ry="8" fill="#2a1608"/><ellipse cx="20" cy="-4" rx="5.5" ry="8" fill="#2a1608"/>
+       <circle cx="-18" cy="-8" r="2" fill="#fff"/><circle cx="22" cy="-8" r="2" fill="#fff"/></g><path d="M-9 14 q9 10 18 0" stroke="#2a1608" stroke-width="3" fill="none" stroke-linecap="round"/></g></g>
+<g transform="translate(227.5,316)"><rect width="152.4" height="28" rx="14" fill="#0b1a24" stroke="#DA5B0B" stroke-opacity=".8"/>
+    <circle cx="15" cy="14" r="5" fill="#DA5B0B"/><text x="26" y="19" font-size="12.5" font-weight="700" fill="#e8f1f6" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">Jupyter Notebook</text></g><g transform="translate(389.9,316)"><rect width="56.2" height="28" rx="14" fill="#0b1a24" stroke="#f34b7d" stroke-opacity=".8"/>
+    <circle cx="15" cy="14" r="5" fill="#f34b7d"/><text x="26" y="19" font-size="12.5" font-weight="700" fill="#e8f1f6" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">C++</text></g><g transform="translate(456.09999999999997,316)"><rect width="78.4" height="28" rx="14" fill="#0b1a24" stroke="#3572A5" stroke-opacity=".8"/>
+    <circle cx="15" cy="14" r="5" fill="#3572A5"/><text x="26" y="19" font-size="12.5" font-weight="700" fill="#e8f1f6" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">Python</text></g><g transform="translate(544.5,316)"><rect width="108" height="28" rx="14" fill="#0b1a24" stroke="#3178c6" stroke-opacity=".8"/>
+    <circle cx="15" cy="14" r="5" fill="#3178c6"/><text x="26" y="19" font-size="12.5" font-weight="700" fill="#e8f1f6" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">TypeScript</text></g>
+<text x="46" y="388" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="36" fill="#f2f6f9">205</text>
+<text x="112" y="388" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#9db4c5">contributions this year · hatchling</text>
+<text x="46" y="414" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#6d8497">24/52 active weeks to go vivid · keep it fed</text>
+<text x="590" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#9db4c5">STREAK 1/13 WEEKS</text><rect x="590" y="378" width="21" height="14" rx="4" fill="#f59a4a"/><rect x="615.5" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="641" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="666.5" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="692" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="717.5" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="743" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="768.5" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="794" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="819.5" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="845" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="870.5" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/><rect x="896" y="378" width="21" height="14" rx="4" fill="#1b2a3a"/>
+</svg>

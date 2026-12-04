@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190"><defs>
+ <radialGradient id="card" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#12465e"/><stop offset="1" stop-color="#07151f"/></radialGradient>
+ <radialGradient id="sky" cx="50%" cy="35%" r="80%"><stop offset="0" stop-color="#0f3d55"/><stop offset="1" stop-color="#071a27"/></radialGradient>
+</defs>
+<rect width="880" height="190" rx="28" fill="url(#card)"/>
+<text x="36" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#86f0c4">PET OWNER</text>
+<text x="36" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="900" fill="#fff">Mahi</text>
+<text x="36" y="122" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#cfe3ee">Jupyter Notebook developer. Working on</text><text x="36" y="146" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#cfe3ee">Ai-Powered-Smart-Traffic-Monitoring-System…</text>
+<text x="36" y="174" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#8aa6b8">india · 1 followers · 22 repositories · ★ 1 stars</text>
+<circle cx="772" cy="95" r="58" fill="none" stroke="#86f0c4" stroke-width="4"/><circle cx="772" cy="95" r="52" fill="#f2f2f2"/>
+</svg>
