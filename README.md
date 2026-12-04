@@ -27,7 +27,7 @@
 mm_black65 = {
     "github": "@mm-black65",
     "interests": ["IoT", "ESP32", "Computer Vision", "Machine Learning"],
-    "languages": ["Python", "C/C++", "Jupyter Notebook"],
+    "languages": ["Python", "C/C++"],
     "currently": "Ai-Powered-Smart-Traffic-Monitoring-System",
 }
 ```
