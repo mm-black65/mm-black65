@@ -51,8 +51,11 @@ mm_black65 = {
 <img src="assets/care-log.svg" width="100%" alt="Care log" />
 </div>
 
+<div align="center"><sub>Generated from GitHub contribution data · refreshed weekly</sub></div>
+
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07151f,50:12465e,100:86f0c4" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07151f,50:12465e,100:86f0c4" width="100%" alt="Decorative footer" />
+<sub>made with curiosity · <a href="https://github.com/mm-black65">mm-black65</a></sub>
 </div>
