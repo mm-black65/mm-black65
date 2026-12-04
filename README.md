@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=86F0C4&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+mm-black65+%F0%9F%91%8B;Building+IoT+%2B+AI+projects;Computer+vision+%26+ESP32+tinkerer" width="100%" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=86F0C4&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Mahi+%F0%9F%91%8B;Building+IoT+%2B+AI+projects;Computer+vision+%26+ESP32+tinkerer" width="100%" alt="Animated introduction" />
 
 <!-- PET CARD -->
 <img src="assets/pet.svg" width="100%" alt="Code pet" />
@@ -26,13 +26,14 @@
 ```python
 mm_black65 = {
     "github": "@mm-black65",
-    "interests": ["IoT", "ESP32", "Computer Vision", "Machine Learning"],
-    "languages": ["Python", "C/C++"],
+    "interests": ["Robotics", "IoT", "ESP32", "Computer Vision", "AI / ML"],
+    "tools": ["Python", "C/C++", "OpenCV", "ROS 2"],
     "currently": "Ai-Powered-Smart-Traffic-Monitoring-System",
 }
 ```
 
-<em>✏️ One or two sentences about what you build.</em>
+<em>I'm a Robotics & AI student who likes building things that connect code to the real world. I'm exploring computer vision, IoT, ESP32 and machine learning, with a long-term goal of creating intelligent autonomous systems.
+</em>
 
 ---
 
